@@ -1,18 +1,15 @@
-# vps-singbox-runbook Wiki 导航
+# sing-box 极简一键脚本 Wiki（256M 小鸡专用）
 
-欢迎来到 **CatEacc/vps-singbox-runbook** 官方 Wiki。本仓库专为 **sing-box v1.14.4 零弃用语法** 打造，无面板单二进制常驻仅约 **20MB 内存**，适合 256M/512M 小内存 VPS 与洁癖党。
+欢迎来到 [`CatEacc/vps-singbox-runbook`](https://github.com/CatEacc/vps-singbox-runbook) 官方 Wiki。本项目专为 **256MB / 512MB 低配 VPS、LXC 与 NAT 小鸡**打造，单二进制常驻仅占 **~20MB 内存**，原生零弃用语法（sing-box v1.14+），一键支持 VLESS-REALITY、Hysteria 2 端口跳跃与火蜥蜴混淆。
 
-## 目录索引
+## 目录导航
 
-1. [[客户端导入与client.json使用]] — SFI / SFM / SFA / Windows 客户端导入与 Fake-IP 零泄露分流说明
-2. [Cloudflare CDN 优选 5 步教学](https://github.com/CatEacc/vps-singbox-runbook/wiki/Cloudflare%E2%80%90CDN%E2%80%90%E4%BC%98%E9%80%895%E6%AD%A5%E6%95%99%E5%AD%A6) — 方案 2（VLESS + WS + TLS）从 DNS 橙云到优选 IP 替换与 521/526 排错
-3. [[家宽中转与云厂商排错FAQ]] — Hy2 单进程原生直通家宽、甲骨文 ARM / AWS 放行端口、默认封禁 TCP 25 说明
+- **[sing-box极简一键脚本（256M小鸡专用）](https://github.com/CatEacc/vps-singbox-runbook/wiki/sing-box%E6%9E%81%E7%AE%80%E4%B8%80%E9%94%AE%E8%84%9A%E6%9C%AC%EF%BC%88256M%E5%B0%8F%E9%B8%A1%E4%B8%93%E7%94%A8%EF%BC%89)** — 核心优势、一键交互/无交互安装、管理命令与 30 秒排障
+- **[sing-box一键搭建详细图文教程](https://github.com/CatEacc/vps-singbox-runbook/wiki/sing-box%E4%B8%80%E9%94%AE%E6%90%AD%E5%BB%BA%E8%AF%A6%E7%BB%86%E5%9B%BE%E6%96%87%E6%95%99%E7%A8%8B)** — 从 256M 小鸡选机、SSH 部署、Hysteria 2 端口跳跃与 BBRv1 实测、sing-box v1.14 真实避坑到全端导入
 
-## 快速一键执行
+## 相关工具与生态
 
-```bash
-bash <(curl -fsSL https://raw.githubusercontent.com/CatEacc/vps-singbox-runbook/main/singbox.sh)
-```
-
-- 主仓库：https://github.com/CatEacc/vps-singbox-runbook
-- Xray + 3x-ui 面板版：https://github.com/CatEacc/vps-xray-runbook
+- 官方网站与完整技术专栏：https://cateacc.github.io/
+- 100 分网络防泄漏在线自检：https://cateacc.github.io/check.html
+- Hysteria 2 底层原理深度拆解：https://cateacc.github.io/posts/hysteria2-deep-dive/
+- 懒得折腾自建与中转？查看 [LooriHost 原生双 ISP 住宅家宽](https://cateacc.github.io/residential.html)（美国 AT&T / Verizon & 台湾 HiNet + DMIT CN2 GIA 双线主备，客服 [@yuanshenSHBot](https://t.me/yuanshenSHBot)）
